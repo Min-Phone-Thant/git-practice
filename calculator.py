@@ -15,3 +15,6 @@ def divide(a, b):
         raise ZeroDivisionError("Cannot be divided by zero")
     else:
         return a / b
+
+
+fruits = ["Apple", "Banana", "Mango"]
