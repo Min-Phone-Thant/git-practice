@@ -15,3 +15,7 @@ def divide(a, b):
         raise ZeroDivisionError("Cannot be divided by zero")
     else:
         return a / b
+
+
+def square(a):
+    return a**2
