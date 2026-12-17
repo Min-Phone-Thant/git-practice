@@ -19,3 +19,4 @@ def divide(a, b):
 
 fruits = ["Apple", "Banana", "Mango"]
 animals = ["Hippo", "Elephant"]
+countries = ["Denmark, UK"]
