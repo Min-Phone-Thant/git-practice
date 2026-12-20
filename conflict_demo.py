@@ -1,2 +1,2 @@
-message = "Hello from Main"
+message = "Hello from Main and conflict-practice"
 print(message)
